@@ -1,0 +1,6 @@
+// Copy this file to Local.xcconfig and replace the placeholders.
+// Local.xcconfig is ignored by Git.
+DEVELOPMENT_TEAM = YOUR_TEAM_ID
+SLOPLINK_BUNDLE_ID = com.example.sloplink
+SLOPLINK_KEYCHAIN_GROUP = com.example.sloplink.shared
+SLOPLINK_STORAGE_NAMESPACE = com.example.sloplink

@@ -1,0 +1,38 @@
+{
+  "configurations" : [
+    {
+      "id" : "F51FF161-76C1-45D4-BDA4-5CF0BD073D54",
+      "name" : "SlopLink Verify",
+      "options" : {
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "codeCoverage" : false,
+    "testTimeoutsEnabled" : true
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : false,
+      "target" : {
+        "containerPath" : "container:SlopLink.xcodeproj",
+        "identifier" : "2608AA7F65972030E600C26A",
+        "name" : "SlopLinkTests"
+      }
+    },
+    {
+      "parallelizable" : false,
+      "selectedTests" : [
+        "SlopLinkOnboardingUITests/testAddHostExplainsDirectT3Pairing",
+        "SlopLinkOnboardingUITests/testAddHostFormSupportsAccessibilityTextSize",
+        "SlopLinkOnboardingUITests/testFirstLaunchShowsEmptyHostsBeforeDirectAddHostForm"
+      ],
+      "target" : {
+        "containerPath" : "container:SlopLink.xcodeproj",
+        "identifier" : "16A58AC53155E43A9F20D711",
+        "name" : "SlopLinkUITests"
+      }
+    }
+  ],
+  "version" : 1
+}

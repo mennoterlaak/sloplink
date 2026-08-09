@@ -1,0 +1,16 @@
+.DS_Store
+.build/
+.derivedData*/
+artifacts/icon-validation/
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+.swiftpm/
+*.p8
+*.mobileprovision
+Configuration/Local.xcconfig
+__pycache__/
+*.pyc

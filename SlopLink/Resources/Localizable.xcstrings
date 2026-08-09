@@ -1,0 +1,4069 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "" : {
+
+    },
+    " " : {
+
+    },
+    "12 characters" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "12 tekens"
+          }
+        }
+      }
+    },
+    "Add a T3 Code host you control to open its workspace." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voeg een T3 Code-host toe die je beheert om de werkruimte te openen."
+          }
+        }
+      }
+    },
+    "Answer every question before submitting" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beantwoord elke vraag voordat je de antwoorden verstuurt"
+          }
+        }
+      }
+    },
+    "Answer every question before submitting." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beantwoord elke vraag voordat je de antwoorden verstuurt."
+          }
+        }
+      }
+    },
+    "Answer these questions" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beantwoord deze vragen"
+          }
+        }
+      }
+    },
+    "Answers are required" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Antwoorden zijn vereist"
+          }
+        }
+      }
+    },
+    "Answers submitted in demo" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Antwoorden verzonden in demo"
+          }
+        }
+      }
+    },
+    "Choose an image no larger than 1 MiB." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kies een afbeelding van maximaal 1 MiB."
+          }
+        }
+      }
+    },
+    "Collaboration" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Samenwerking"
+          }
+        }
+      }
+    },
+    "Could not add image" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afbeelding kon niet worden toegevoegd"
+          }
+        }
+      }
+    },
+    "Could not submit answers" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Antwoorden konden niet worden verstuurd"
+          }
+        }
+      }
+    },
+    "Earlier plan" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eerder plan"
+          }
+        }
+      }
+    },
+    "Enter all 12 characters shown by T3 Code." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voer alle 12 tekens in die T3 Code toont."
+          }
+        }
+      }
+    },
+    "Enter the 12-character code shown by T3 Code, or paste the full pairing link. It expires after five minutes." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voer de code van 12 tekens in die T3 Code toont, of plak de volledige koppelingslink. Deze verloopt na vijf minuten."
+          }
+        }
+      }
+    },
+    "Enter the 12-character pairing code shown by T3 Code." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voer de koppelingscode van 12 tekens in die T3 Code toont."
+          }
+        }
+      }
+    },
+    "File access" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bestandstoegang"
+          }
+        }
+      }
+    },
+    "File read" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bestand lezen"
+          }
+        }
+      }
+    },
+    "Files Unavailable" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bestanden niet beschikbaar"
+          }
+        }
+      }
+    },
+    "Image File" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afbeeldingsbestand"
+          }
+        }
+      }
+    },
+    "Image required" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afbeelding vereist"
+          }
+        }
+      }
+    },
+    "Image too large" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afbeelding is te groot"
+          }
+        }
+      }
+    },
+    "Image View" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afbeelding bekijken"
+          }
+        }
+      }
+    },
+    "Image view" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afbeelding bekijken"
+          }
+        }
+      }
+    },
+    "Implemented" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geïmplementeerd"
+          }
+        }
+      }
+    },
+    "Implemented plan" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geïmplementeerd plan"
+          }
+        }
+      }
+    },
+    "Input needed" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invoer nodig"
+          }
+        }
+      }
+    },
+    "MCP Tool" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MCP-tool"
+          }
+        }
+      }
+    },
+    "MCP tool" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MCP-tool"
+          }
+        }
+      }
+    },
+    "Or type a custom answer" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Of typ een eigen antwoord"
+          }
+        }
+      }
+    },
+    "Pairing code" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koppelingscode"
+          }
+        }
+      }
+    },
+    "Plan ready" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plan gereed"
+          }
+        }
+      }
+    },
+    "Refine or implement this plan from T3 for now." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verfijn of implementeer dit plan voorlopig via T3."
+          }
+        }
+      }
+    },
+    "Remove From This iPad" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwijder van deze iPad"
+          }
+        }
+      }
+    },
+    "Select one or more options, or type a custom answer." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecteer een of meer opties of typ een eigen antwoord."
+          }
+        }
+      }
+    },
+    "Send these answers to the thread" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verstuur deze antwoorden naar de taak"
+          }
+        }
+      }
+    },
+    "Start your T3 Code environment on your own computer or cloud VM, then enter its HTTPS address and short-lived pairing code." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start je T3 Code-omgeving op je eigen computer of cloud-VM en voer vervolgens het HTTPS-adres en de kortlevende koppelingscode in."
+          }
+        }
+      }
+    },
+    "Submit answers" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Antwoorden versturen"
+          }
+        }
+      }
+    },
+    "Submitting answers" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Antwoorden worden verstuurd"
+          }
+        }
+      }
+    },
+    "Submitting answers…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Antwoorden worden verstuurd…"
+          }
+        }
+      }
+    },
+    "T3 currently accepts image attachments only. Choose a photo or image file." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "T3 accepteert momenteel alleen afbeeldingsbijlagen. Kies een foto of afbeeldingsbestand."
+          }
+        }
+      }
+    },
+    "The attachment could not be decoded." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De bijlage kon niet worden gedecodeerd."
+          }
+        }
+      }
+    },
+    "This T3 connection does not expose file browsing yet." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deze T3-verbinding biedt nog geen toegang tot bestanden."
+          }
+        }
+      }
+    },
+    "Tool" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tool"
+          }
+        }
+      }
+    },
+    "Tool data" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toolgegevens"
+          }
+        }
+      }
+    },
+    "User input needed" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invoer van gebruiker nodig"
+          }
+        }
+      }
+    },
+    "User input needed: %@" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invoer van gebruiker nodig: %@"
+          }
+        }
+      }
+    },
+    "Web Search" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zoeken op internet"
+          }
+        }
+      }
+    },
+    "Web search" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zoeken op internet"
+          }
+        }
+      }
+    },
+    "%@  +%lld −%lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@  +%2$lld −%3$lld"
+          }
+        }
+      }
+    },
+    "%@ %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$@"
+          }
+        }
+      }
+    },
+    "%@ · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "%@ — Ended" : {
+
+    },
+    "%@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$@"
+          }
+        }
+      }
+    },
+    "%@, %lld additions, %lld deletions" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$lld additions, %3$lld deletions"
+          }
+        }
+      }
+    },
+    "%@. %@. %@%@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@. %2$@. %3$@%4$@."
+          }
+        }
+      }
+    },
+    "%lld columns by %lld rows" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld columns by %2$lld rows"
+          }
+        }
+      }
+    },
+    "%lld unread" : {
+
+    },
+    "%lld." : {
+
+    },
+    "A turn can include up to four attachments." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Een beurt kan maximaal vier bijlagen bevatten."
+          }
+        }
+      }
+    },
+    "About" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Info"
+          }
+        }
+      }
+    },
+    "Active" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actief"
+          }
+        }
+      }
+    },
+    "Add Host" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Host toevoegen"
+          }
+        }
+      }
+    },
+    "Add attachment" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voeg bijlage toe"
+          }
+        }
+      }
+    },
+    "Address" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adres"
+          }
+        }
+      }
+    },
+    "Advanced" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geavanceerd"
+          }
+        }
+      }
+    },
+    "Advanced model settings" : {
+
+    },
+    "Allow for this session" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sta toe voor deze sessie"
+          }
+        }
+      }
+    },
+    "Allow once" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sta eenmaal toe"
+          }
+        }
+      }
+    },
+    "Always ask before changing files outside the project or using the internet." : {
+
+    },
+    "App" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App"
+          }
+        }
+      }
+    },
+    "App Settings" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App-instellingen"
+          }
+        }
+      }
+    },
+    "Approval" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Goedkeuring"
+          }
+        }
+      }
+    },
+    "Approval denied" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Goedkeuring geweigerd"
+          }
+        }
+      }
+    },
+    "Approval granted in demo" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Goedkeuring verleend in demo"
+          }
+        }
+      }
+    },
+    "Approval required: %@" : {
+
+    },
+    "Approve for me" : {
+
+    },
+    "Archive" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Archiveer"
+          }
+        }
+      }
+    },
+    "Archived" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gearchiveerd"
+          }
+        }
+      }
+    },
+    "Ask before commands outside the trusted set." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vraag toestemming voor commando's buiten de vertrouwde set."
+          }
+        }
+      }
+    },
+    "Ask for approval" : {
+
+    },
+    "Attach up to four files, no more than 1 MiB each and 2 MiB total." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voeg maximaal vier bestanden toe, elk hoogstens 1 MiB en samen hoogstens 2 MiB."
+          }
+        }
+      }
+    },
+    "Attachment limit reached" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Limiet voor bijlagen bereikt"
+          }
+        }
+      }
+    },
+    "Attachment too large" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bijlage is te groot"
+          }
+        }
+      }
+    },
+    "Attachments for one turn can total up to 2 MiB." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bijlagen voor één beurt mogen samen maximaal 2 MiB zijn."
+          }
+        }
+      }
+    },
+    "Attachments too large" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bijlagen zijn te groot"
+          }
+        }
+      }
+    },
+    "Authenticate to connect to your T3 Code environments." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verifieer jezelf om verbinding te maken met je T3 Code-omgevingen."
+          }
+        }
+      }
+    },
+    "Authenticating…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verifiëren…"
+          }
+        }
+      }
+    },
+    "Authentication was not completed." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De verificatie is niet voltooid."
+          }
+        }
+      }
+    },
+    "Back" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terug"
+          }
+        }
+      }
+    },
+    "Back to Files" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terug naar bestanden"
+          }
+        }
+      }
+    },
+    "Binary File Changed" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Binair bestand gewijzigd"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annuleer"
+          }
+        }
+      }
+    },
+    "Cancelled" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geannuleerd"
+          }
+        }
+      }
+    },
+    "Changed file" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gewijzigd bestand"
+          }
+        }
+      }
+    },
+    "Changes" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wijzigingen"
+          }
+        }
+      }
+    },
+    "Changes will appear here as they arrive." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wijzigingen verschijnen hier zodra ze binnenkomen."
+          }
+        }
+      }
+    },
+    "Choose Changed File" : {
+
+    },
+    "Choose Terminal" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kies terminal"
+          }
+        }
+      }
+    },
+    "Choose a Host" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kies een host"
+          }
+        }
+      }
+    },
+    "Choose a Task" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kies een taak"
+          }
+        }
+      }
+    },
+    "Choose a changed file to review" : {
+
+    },
+    "Choose a project" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kies een project"
+          }
+        }
+      }
+    },
+    "Choose a running terminal first" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kies eerst een actieve terminal"
+          }
+        }
+      }
+    },
+    "Choose a terminal." : {
+
+    },
+    "Choose an attachment no larger than 1 MiB." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kies een bijlage van maximaal 1 MiB."
+          }
+        }
+      }
+    },
+    "Choose reasoning effort or open advanced model settings" : {
+
+    },
+    "Choose sandbox and approval behavior" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kies sandbox- en goedkeuringsgedrag"
+          }
+        }
+      }
+    },
+    "Choose the current branch or create a new worktree from a branch" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kies de huidige branch of maak een nieuwe worktree vanaf een branch"
+          }
+        }
+      }
+    },
+    "Choose, open, or close a terminal" : {
+
+    },
+    "Close" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sluit"
+          }
+        }
+      }
+    },
+    "Close %@" : {
+
+    },
+    "Close %@?" : {
+
+    },
+    "Close Terminal" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sluit terminal"
+          }
+        }
+      }
+    },
+    "Code" : {
+
+    },
+    "Codex" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Codex"
+          }
+        }
+      }
+    },
+    "Codex can access paths and resources outside the project sandbox." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Codex heeft toegang tot paden en bronnen buiten de projectsandbox."
+          }
+        }
+      }
+    },
+    "Codex can change files inside the selected project." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Codex kan bestanden in het geselecteerde project wijzigen."
+          }
+        }
+      }
+    },
+    "Codex can inspect files, but cannot change them." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Codex kan bestanden bekijken, maar niet wijzigen."
+          }
+        }
+      }
+    },
+    "Codex is responding" : {
+
+    },
+    "Collapse" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inklappen"
+          }
+        }
+      }
+    },
+    "Column %lld: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Column %1$lld: %2$@"
+          }
+        }
+      }
+    },
+    "Command" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commando"
+          }
+        }
+      }
+    },
+    "Command Output" : {
+
+    },
+    "Completed" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voltooid"
+          }
+        }
+      }
+    },
+    "Completed item" : {
+
+    },
+    "Composer" : {
+
+    },
+    "Connect" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbinden"
+          }
+        }
+      }
+    },
+    "Connect a Host You Control" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbind een host die jij beheert"
+          }
+        }
+      }
+    },
+    "Connect to this host before opening its projects, tasks, and tools." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maak verbinding met deze host voordat je de projecten, taken en functies opent."
+          }
+        }
+      }
+    },
+    "Connected" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbonden"
+          }
+        }
+      }
+    },
+    "Connecting" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbinden"
+          }
+        }
+      }
+    },
+    "Connecting to %@" : {
+
+    },
+    "Connecting…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbinden…"
+          }
+        }
+      }
+    },
+    "Contents of %@" : {
+
+    },
+    "Continue refining" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verder verfijnen"
+          }
+        }
+      }
+    },
+    "Copied" : {
+
+    },
+    "Copy code" : {
+
+    },
+    "Copy to composer" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopieer naar invoerveld"
+          }
+        }
+      }
+    },
+    "Could Not Load Changes" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wijzigingen konden niet worden geladen"
+          }
+        }
+      }
+    },
+    "Could Not Load Files" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bestanden konden niet worden geladen"
+          }
+        }
+      }
+    },
+    "Could not add photo" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foto kon niet worden toegevoegd"
+          }
+        }
+      }
+    },
+    "Could not answer approval" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Goedkeuring kon niet worden beantwoord"
+          }
+        }
+      }
+    },
+    "Could not close terminal" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terminal kon niet worden gesloten"
+          }
+        }
+      }
+    },
+    "Could not create task" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taak kon niet worden aangemaakt"
+          }
+        }
+      }
+    },
+    "Could not open terminal" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terminal kon niet worden geopend"
+          }
+        }
+      }
+    },
+    "Could not remove profile" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profiel kon niet worden verwijderd"
+          }
+        }
+      }
+    },
+    "Could not stop task" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taak kon niet worden gestopt"
+          }
+        }
+      }
+    },
+    "Could not update task" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taak kon niet worden bijgewerkt"
+          }
+        }
+      }
+    },
+    "Couldn’t Load Output" : {
+
+    },
+    "Created" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aangemaakt"
+          }
+        }
+      }
+    },
+    "Current Branch" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Huidige branch"
+          }
+        }
+      }
+    },
+    "Custom (config.toml)" : {
+
+    },
+    "Day" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dag"
+          }
+        }
+      }
+    },
+    "Default" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standaard"
+          }
+        }
+      }
+    },
+    "Delete" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwijder"
+          }
+        }
+      }
+    },
+    "Delete %@?" : {
+
+    },
+    "Demo" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demo"
+          }
+        }
+      }
+    },
+    "Demo mode is offline. Pair a host to run this request." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De demomodus is offline. Koppel een host om deze opdracht uit te voeren."
+          }
+        }
+      }
+    },
+    "Deny" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weiger"
+          }
+        }
+      }
+    },
+    "Describe what to change…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beschrijf wat er moet veranderen…"
+          }
+        }
+      }
+    },
+    "Diagram could not be rendered" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diagram kon niet worden weergegeven"
+          }
+        }
+      }
+    },
+    "Dictate" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dicteren"
+          }
+        }
+      }
+    },
+    "Dictation unavailable" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dicteren niet beschikbaar"
+          }
+        }
+      }
+    },
+    "Disconnect" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbreek verbinding"
+          }
+        }
+      }
+    },
+    "Disconnected" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niet verbonden"
+          }
+        }
+      }
+    },
+    "Done" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gereed"
+          }
+        }
+      }
+    },
+    "Drag left or right, tap a level, or swipe up and down to adjust" : {
+
+    },
+    "Empty Folder" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lege map"
+          }
+        }
+      }
+    },
+    "Enabled" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ingeschakeld"
+          }
+        }
+      }
+    },
+    "Ended" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beëindigd"
+          }
+        }
+      }
+    },
+    "Enter a private HTTPS address without a query or fragment." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voer een privé-HTTPS-adres in zonder query of fragment."
+          }
+        }
+      }
+    },
+    "Error" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fout"
+          }
+        }
+      }
+    },
+    "Error: %@" : {
+
+    },
+    "Establishing a secure connection. The workspace will open when this host is ready." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Er wordt een beveiligde verbinding tot stand gebracht. De werkruimte wordt geopend zodra deze host klaar is."
+          }
+        }
+      }
+    },
+    "Exit full screen" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volledig scherm verlaten"
+          }
+        }
+      }
+    },
+    "Expand" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uitklappen"
+          }
+        }
+      }
+    },
+    "Expires" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verloopt"
+          }
+        }
+      }
+    },
+    "External action" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Externe actie"
+          }
+        }
+      }
+    },
+    "Extra High" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Extra hoog"
+          }
+        }
+      }
+    },
+    "Failed" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mislukt"
+          }
+        }
+      }
+    },
+    "Fast" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snel"
+          }
+        }
+      }
+    },
+    "Fast mode off" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snelle modus uit"
+          }
+        }
+      }
+    },
+    "Fast mode on" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snelle modus aan"
+          }
+        }
+      }
+    },
+    "Fast responses use the priority service tier and may increase usage" : {
+
+    },
+    "File" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bestand"
+          }
+        }
+      }
+    },
+    "File Change" : {
+
+    },
+    "File change" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bestandswijziging"
+          }
+        }
+      }
+    },
+    "File changed on host" : {
+
+    },
+    "File changed or could not be saved" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bestand is gewijzigd of kon niet worden bewaard"
+          }
+        }
+      }
+    },
+    "File previews support UTF-8 files up to 2 MiB." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bestandsvoorbeelden ondersteunen UTF-8-bestanden tot 2 MiB."
+          }
+        }
+      }
+    },
+    "File too large" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bestand is te groot"
+          }
+        }
+      }
+    },
+    "Files" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bestanden"
+          }
+        }
+      }
+    },
+    "Finish or stop the current turn before continuing this plan." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rond de huidige beurt af of stop deze voordat je met dit plan verdergaat."
+          }
+        }
+      }
+    },
+    "Focuses terminal input. Typed characters send immediately." : {
+
+    },
+    "Following latest activity" : {
+
+    },
+    "Forward" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vooruit"
+          }
+        }
+      }
+    },
+    "Full Access" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volledige toegang"
+          }
+        }
+      }
+    },
+    "Full access" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volledige toegang"
+          }
+        }
+      }
+    },
+    "Full computer access for the next turn (increased risk)." : {
+
+    },
+    "Go" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ga"
+          }
+        }
+      }
+    },
+    "Hidden" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verborgen"
+          }
+        }
+      }
+    },
+    "Hide Workspace Tools" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verberg werkruimtefuncties"
+          }
+        }
+      }
+    },
+    "Hide file tree" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bestandenboom verbergen"
+          }
+        }
+      }
+    },
+    "High" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoog"
+          }
+        }
+      }
+    },
+    "High risk" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoog risico"
+          }
+        }
+      }
+    },
+    "Host" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Host"
+          }
+        }
+      }
+    },
+    "Host Actions" : {
+
+    },
+    "Host Details" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hostgegevens"
+          }
+        }
+      }
+    },
+    "Host Unavailable" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Host niet beschikbaar"
+          }
+        }
+      }
+    },
+    "Host address" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hostadres"
+          }
+        }
+      }
+    },
+    "Host disconnected. Reconnect to fetch the latest data." : {
+
+    },
+    "Host unavailable. Reconnect to fetch the latest data." : {
+
+    },
+    "Hosts" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hosts"
+          }
+        }
+      }
+    },
+    "Idle" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inactief"
+          }
+        }
+      }
+    },
+    "Image" : {
+
+    },
+    "Image could not be loaded" : {
+
+    },
+    "Image unavailable" : {
+
+    },
+    "Implement this plan" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dit plan uitvoeren"
+          }
+        }
+      }
+    },
+    "Implement this plan." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voer dit plan uit."
+          }
+        }
+      }
+    },
+    "Implementation plan" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Implementatieplan"
+          }
+        }
+      }
+    },
+    "Incomplete item" : {
+
+    },
+    "Insert new line" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nieuwe regel invoegen"
+          }
+        }
+      }
+    },
+    "Intelligence" : {
+
+    },
+    "Interactive" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interactief"
+          }
+        }
+      }
+    },
+    "Interrupted" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Onderbroken"
+          }
+        }
+      }
+    },
+    "Keep Locked" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vergrendeld houden"
+          }
+        }
+      }
+    },
+    "Keychain error %d" : {
+
+    },
+    "Last connected" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laatst verbonden"
+          }
+        }
+      }
+    },
+    "Let Codex request approval when it reaches a boundary." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laat Codex om goedkeuring vragen wanneer het een grens bereikt."
+          }
+        }
+      }
+    },
+    "Light" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Licht"
+          }
+        }
+      }
+    },
+    "Live" : {
+
+    },
+    "Loading %@…" : {
+
+    },
+    "Loading changes…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wijzigingen laden…"
+          }
+        }
+      }
+    },
+    "Loading files…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bestanden laden…"
+          }
+        }
+      }
+    },
+    "Loading hosts…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hosts laden…"
+          }
+        }
+      }
+    },
+    "Loading image…" : {
+
+    },
+    "Loading plans…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plannen laden…"
+          }
+        }
+      }
+    },
+    "Loading sources…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bronnen laden…"
+          }
+        }
+      }
+    },
+    "Loading subagent output…" : {
+
+    },
+    "Loading subagents…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Subagenten laden…"
+          }
+        }
+      }
+    },
+    "Loading tasks…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taken laden…"
+          }
+        }
+      }
+    },
+    "Loading workspace…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Werkruimte laden…"
+          }
+        }
+      }
+    },
+    "Low risk" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laag risico"
+          }
+        }
+      }
+    },
+    "Marketing Effects" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Marketingeffecten"
+          }
+        }
+      }
+    },
+    "Max" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Max"
+          }
+        }
+      }
+    },
+    "Medium" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gemiddeld"
+          }
+        }
+      }
+    },
+    "Medium risk" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gemiddeld risico"
+          }
+        }
+      }
+    },
+    "Mermaid diagram" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mermaid-diagram"
+          }
+        }
+      }
+    },
+    "Message was not sent" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bericht is niet verstuurd"
+          }
+        }
+      }
+    },
+    "Microphone access is disabled in Settings." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Microfoontoegang is uitgeschakeld in Instellingen."
+          }
+        }
+      }
+    },
+    "Minimal" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minimaal"
+          }
+        }
+      }
+    },
+    "Model" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model"
+          }
+        }
+      }
+    },
+    "Model and reasoning" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model en redeneervermogen"
+          }
+        }
+      }
+    },
+    "Name" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Naam"
+          }
+        }
+      }
+    },
+    "Network access" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Netwerktoegang"
+          }
+        }
+      }
+    },
+    "Never" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nooit"
+          }
+        }
+      }
+    },
+    "New Terminal" : {
+
+    },
+    "New Thread" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nieuwe thread"
+          }
+        }
+      }
+    },
+    "New Worktree" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nieuwe worktree"
+          }
+        }
+      }
+    },
+    "New Worktree From Branch" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nieuwe worktree vanaf branch"
+          }
+        }
+      }
+    },
+    "New activity" : {
+
+    },
+    "Next %@" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volgende %@"
+          }
+        }
+      }
+    },
+    "No Changes Yet" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nog geen wijzigingen"
+          }
+        }
+      }
+    },
+    "No Files" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen bestanden"
+          }
+        }
+      }
+    },
+    "No Host" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen host"
+          }
+        }
+      }
+    },
+    "No Hosts Connected" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen hosts verbonden"
+          }
+        }
+      }
+    },
+    "No Messages Yet" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nog geen berichten"
+          }
+        }
+      }
+    },
+    "No Output Yet" : {
+
+    },
+    "No Plans" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen plannen"
+          }
+        }
+      }
+    },
+    "No Sources" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen bronnen"
+          }
+        }
+      }
+    },
+    "No Subagents" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen subagenten"
+          }
+        }
+      }
+    },
+    "No Terminal" : {
+
+    },
+    "No active terminal" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen actieve terminal"
+          }
+        }
+      }
+    },
+    "No changed file selected" : {
+
+    },
+    "No matching tasks" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen overeenkomende taken"
+          }
+        }
+      }
+    },
+    "No project selected" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen project geselecteerd"
+          }
+        }
+      }
+    },
+    "No projects" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen projecten"
+          }
+        }
+      }
+    },
+    "No tasks yet" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nog geen taken"
+          }
+        }
+      }
+    },
+    "None" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen"
+          }
+        }
+      }
+    },
+    "None selected" : {
+
+    },
+    "Not selected" : {
+
+    },
+    "Not supported by this host." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niet ondersteund door deze host."
+          }
+        }
+      }
+    },
+    "Notice" : {
+
+    },
+    "OK" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "Offline" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Offline"
+          }
+        }
+      }
+    },
+    "Once" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eenmalig"
+          }
+        }
+      }
+    },
+    "Only ask for actions detected as potentially unsafe." : {
+
+    },
+    "Open Terminal" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open terminal"
+          }
+        }
+      }
+    },
+    "Open Workspace" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open workspace"
+          }
+        }
+      }
+    },
+    "Open a shell in %@." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open een shell in %@."
+          }
+        }
+      }
+    },
+    "Open files full screen" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open bestanden op volledig scherm"
+          }
+        }
+      }
+    },
+    "Open image file" : {
+
+    },
+    "Open model, intelligence, and speed settings" : {
+
+    },
+    "Open or refresh a folder to populate the file tree." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open of vernieuw een map om de bestandenboom te vullen."
+          }
+        }
+      }
+    },
+    "Open or select a running terminal before sending input." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open of selecteer een actieve terminal voordat je invoer verstuurt."
+          }
+        }
+      }
+    },
+    "Open plan full screen" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open plan op volledig scherm"
+          }
+        }
+      }
+    },
+    "Open review full screen" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open beoordeling op volledig scherm"
+          }
+        }
+      }
+    },
+    "Open terminal full screen" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open terminal op volledig scherm"
+          }
+        }
+      }
+    },
+    "Opening %@…" : {
+
+    },
+    "Opening file…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bestand openen…"
+          }
+        }
+      }
+    },
+    "Opens file preview" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opent bestandsvoorbeeld"
+          }
+        }
+      }
+    },
+    "Opens folder" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opent map"
+          }
+        }
+      }
+    },
+    "Opens task" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opent taak"
+          }
+        }
+      }
+    },
+    "Opens this host’s workspace" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opent de workspace van deze host"
+          }
+        }
+      }
+    },
+    "Opens this subagent's output full screen" : {
+
+    },
+    "Output" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uitvoer"
+          }
+        }
+      }
+    },
+    "Pair" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koppel"
+          }
+        }
+      }
+    },
+    "Pair Again" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koppel opnieuw"
+          }
+        }
+      }
+    },
+    "Pairing Code" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koppelingscode"
+          }
+        }
+      }
+    },
+    "Pairing failed" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koppelen mislukt"
+          }
+        }
+      }
+    },
+    "Pairing securely…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Veilig koppelen…"
+          }
+        }
+      }
+    },
+    "Paused" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gepauzeerd"
+          }
+        }
+      }
+    },
+    "Pending" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In behandeling"
+          }
+        }
+      }
+    },
+    "Permission" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toestemming"
+          }
+        }
+      }
+    },
+    "Permissions" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Machtigingen"
+          }
+        }
+      }
+    },
+    "Photo %lld.%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Photo %1$lld.%2$@"
+          }
+        }
+      }
+    },
+    "Photos" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foto's"
+          }
+        }
+      }
+    },
+    "Plan" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plan"
+          }
+        }
+      }
+    },
+    "Plan follow-up was not sent" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vervolgbericht voor plan is niet verzonden"
+          }
+        }
+      }
+    },
+    "Plan refinement message" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bericht om het plan te verfijnen"
+          }
+        }
+      }
+    },
+    "Plans" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plannen"
+          }
+        }
+      }
+    },
+    "Plans created in this task will appear here." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plannen die in deze taak worden gemaakt, verschijnen hier."
+          }
+        }
+      }
+    },
+    "Platform" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Platform"
+          }
+        }
+      }
+    },
+    "Please review the attached file(s)." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Controleer de bijgevoegde bestanden."
+          }
+        }
+      }
+    },
+    "Preparing" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voorbereiden"
+          }
+        }
+      }
+    },
+    "Preparing %@" : {
+
+    },
+    "Press Command-period on a hardware keyboard" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Druk op Command-punt op een fysiek toetsenbord"
+          }
+        }
+      }
+    },
+    "Project" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Project"
+          }
+        }
+      }
+    },
+    "Project Directory" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Projectmap"
+          }
+        }
+      }
+    },
+    "Project root" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Projectmap"
+          }
+        }
+      }
+    },
+    "Prompt" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opdracht"
+          }
+        }
+      }
+    },
+    "Proposed plan" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voorgesteld plan"
+          }
+        }
+      }
+    },
+    "Protocol" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Protocol"
+          }
+        }
+      }
+    },
+    "Provider" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Provider"
+          }
+        }
+      }
+    },
+    "Quick Edit is limited to 2 MiB." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snel bewerken is beperkt tot 2 MiB."
+          }
+        }
+      }
+    },
+    "Quick Edit is read-only in demo mode." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snel bewerken is alleen-lezen in de demomodus."
+          }
+        }
+      }
+    },
+    "Quote" : {
+
+    },
+    "Read only" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alleen-lezen"
+          }
+        }
+      }
+    },
+    "Reading earlier activity" : {
+
+    },
+    "Ready" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gereed"
+          }
+        }
+      }
+    },
+    "Reasoning" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Redeneren"
+          }
+        }
+      }
+    },
+    "Reasoning effort" : {
+
+    },
+    "Reasoning summary" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Redeneersamenvatting"
+          }
+        }
+      }
+    },
+    "Recent output: %@" : {
+
+    },
+    "Reconnect" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbind opnieuw"
+          }
+        }
+      }
+    },
+    "Reconnect attempt %lld is waiting until %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Reconnect attempt %1$lld is waiting until %2$@."
+          }
+        }
+      }
+    },
+    "Reconnect to %@" : {
+
+    },
+    "Reconnecting to %@" : {
+
+    },
+    "Reconnecting…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opnieuw verbinden…"
+          }
+        }
+      }
+    },
+    "Refresh Current Folder" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vernieuw huidige map"
+          }
+        }
+      }
+    },
+    "Refresh Failed" : {
+
+    },
+    "Refresh subagent output" : {
+
+    },
+    "Refreshing subagent output" : {
+
+    },
+    "Remove %@" : {
+
+    },
+    "Remove Host" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwijder host"
+          }
+        }
+      }
+    },
+    "Rendered" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weergegeven"
+          }
+        }
+      }
+    },
+    "Rendering" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wordt weergegeven"
+          }
+        }
+      }
+    },
+    "Rendering diagram…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diagram wordt weergegeven…"
+          }
+        }
+      }
+    },
+    "Response" : {
+
+    },
+    "Retry" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opnieuw proberen"
+          }
+        }
+      }
+    },
+    "Retry %lld" : {
+
+    },
+    "Retry Now" : {
+
+    },
+    "Return" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Return"
+          }
+        }
+      }
+    },
+    "Return Key" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Return-toets"
+          }
+        }
+      }
+    },
+    "Return inserts a new line." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Return voegt een nieuwe regel in."
+          }
+        }
+      }
+    },
+    "Return sends. Shift-Return inserts a new line." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Return verstuurt. Shift-Return voegt een nieuwe regel in."
+          }
+        }
+      }
+    },
+    "Review changes" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wijzigingen beoordelen"
+          }
+        }
+      }
+    },
+    "Row %lld, column %lld: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Row %1$lld, column %2$lld: %3$@"
+          }
+        }
+      }
+    },
+    "Run" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voer uit"
+          }
+        }
+      }
+    },
+    "Run commands without requesting approval." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voer commando's uit zonder om goedkeuring te vragen."
+          }
+        }
+      }
+    },
+    "Running" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actief"
+          }
+        }
+      }
+    },
+    "Save" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bewaar"
+          }
+        }
+      }
+    },
+    "Saved Hosts" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opgeslagen hosts"
+          }
+        }
+      }
+    },
+    "Scroll to the newest conversation activity" : {
+
+    },
+    "Secret access" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toegang tot geheimen"
+          }
+        }
+      }
+    },
+    "Section break" : {
+
+    },
+    "Secure storage unavailable" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Veilige opslag niet beschikbaar"
+          }
+        }
+      }
+    },
+    "Select Project" : {
+
+    },
+    "Select a host to open its workspace." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecteer een host om de workspace te openen."
+          }
+        }
+      }
+    },
+    "Select a task to inspect its changes." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecteer een taak om de wijzigingen te bekijken."
+          }
+        }
+      }
+    },
+    "Select a task to see its plans." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecteer een taak om de plannen te bekijken."
+          }
+        }
+      }
+    },
+    "Select a task to see its sources." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecteer een taak om de bronnen te bekijken."
+          }
+        }
+      }
+    },
+    "Select a task to see its subagents." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecteer een taak om de subagenten te bekijken."
+          }
+        }
+      }
+    },
+    "Select a thread in the sidebar to continue, or send a message to start a new one." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecteer een thread in de zijbalk om verder te gaan, of stuur een bericht om een nieuwe te starten."
+          }
+        }
+      }
+    },
+    "Selected" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geselecteerd"
+          }
+        }
+      }
+    },
+    "Selected Host" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geselecteerde host"
+          }
+        }
+      }
+    },
+    "Selects this project" : {
+
+    },
+    "Selects this project and shows its tasks" : {
+
+    },
+    "Send message" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verstuur bericht"
+          }
+        }
+      }
+    },
+    "Send message (⌘↩)" : {
+
+    },
+    "Send plan refinement" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Planverfijning versturen"
+          }
+        }
+      }
+    },
+    "Sending" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Versturen"
+          }
+        }
+      }
+    },
+    "Sending approval decision" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Goedkeuringsbeslissing versturen"
+          }
+        }
+      }
+    },
+    "Sending decision…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beslissing versturen…"
+          }
+        }
+      }
+    },
+    "Sessions" : {
+
+    },
+    "Set an iPad passcode before using SlopLink." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stel een iPad-toegangscode in voordat je SlopLink gebruikt."
+          }
+        }
+      }
+    },
+    "Set reasoning effort for this turn" : {
+
+    },
+    "Settings…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instellingen…"
+          }
+        }
+      }
+    },
+    "Show Workspace Tools" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toon werkruimtefuncties"
+          }
+        }
+      }
+    },
+    "Show file tree" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bestandenboom tonen"
+          }
+        }
+      }
+    },
+    "Shown" : {
+
+    },
+    "Shows Codex model colors and the enhanced intelligence slider" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toont Codex-modelkleuren en de uitgebreide intelligentieschuifregelaar"
+          }
+        }
+      }
+    },
+    "SlopLink" : {
+
+    },
+    "SlopLink Locked" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SlopLink vergrendeld"
+          }
+        }
+      }
+    },
+    "Source" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bron"
+          }
+        }
+      }
+    },
+    "Source shown because rendering failed" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Broncode weergegeven omdat weergave is mislukt"
+          }
+        }
+      }
+    },
+    "Sources" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bronnen"
+          }
+        }
+      }
+    },
+    "Sources used by this task will appear here." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bronnen die door deze taak worden gebruikt, verschijnen hier."
+          }
+        }
+      }
+    },
+    "Speech recognition is disabled in Settings." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spraakherkenning is uitgeschakeld in Instellingen."
+          }
+        }
+      }
+    },
+    "Speech recognition is unavailable." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spraakherkenning is niet beschikbaar."
+          }
+        }
+      }
+    },
+    "Speed" : {
+
+    },
+    "Standard" : {
+
+    },
+    "Start task" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start taak"
+          }
+        }
+      }
+    },
+    "Start task (⌘↩)" : {
+
+    },
+    "Starting" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starten"
+          }
+        }
+      }
+    },
+    "Stop" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stoppen"
+          }
+        }
+      }
+    },
+    "Stop dictation" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop dicteren"
+          }
+        }
+      }
+    },
+    "Stop task" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop taak"
+          }
+        }
+      }
+    },
+    "Stop task (⌘.)" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop taak (⌘.)"
+          }
+        }
+      }
+    },
+    "Subagent output was attributed to the wrong task." : {
+
+    },
+    "Subagents" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Subagenten"
+          }
+        }
+      }
+    },
+    "Subagents created by this task will appear here." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Subagenten die door deze taak worden aangemaakt, verschijnen hier."
+          }
+        }
+      }
+    },
+    "Switching hosts" : {
+
+    },
+    "Table with %lld rows and %lld columns" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Table with %1$lld rows and %2$lld columns"
+          }
+        }
+      }
+    },
+    "Tasks Unavailable" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taken niet beschikbaar"
+          }
+        }
+      }
+    },
+    "Terminal" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terminal"
+          }
+        }
+      }
+    },
+    "Terminal Unavailable" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terminal niet beschikbaar"
+          }
+        }
+      }
+    },
+    "Terminal ended." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terminal beëindigd."
+          }
+        }
+      }
+    },
+    "Terminal input" : {
+
+    },
+    "Terminal input failed" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terminalinvoer mislukt"
+          }
+        }
+      }
+    },
+    "Terminal unavailable" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terminal niet beschikbaar"
+          }
+        }
+      }
+    },
+    "The connection was interrupted. Reconnect attempt %lld is in progress." : {
+
+    },
+    "The demo terminal is read-only." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De demoterminal is alleen-lezen."
+          }
+        }
+      }
+    },
+    "The device signing key could not be restored." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De ondertekeningssleutel van het apparaat kon niet worden hersteld."
+          }
+        }
+      }
+    },
+    "The host returned an invalid pairing response." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De host stuurde een ongeldig koppelingsantwoord."
+          }
+        }
+      }
+    },
+    "The request was cancelled." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Het verzoek is geannuleerd."
+          }
+        }
+      }
+    },
+    "The secure connection is ready. SlopLink is loading this host’s projects and tasks before opening the workspace." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De beveiligde verbinding is klaar. SlopLink laadt de projecten en taken van deze host voordat de werkruimte wordt geopend."
+          }
+        }
+      }
+    },
+    "This deletes the saved T3 connection and token from this iPad. To invalidate the server session immediately, revoke this client in T3 Code." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiermee verwijder je de opgeslagen T3-verbinding en het token van deze iPad. Trek de toegang van deze client in T3 Code in om de serversessie direct ongeldig te maken."
+          }
+        }
+      }
+    },
+    "This host is connected and ready." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deze host is verbonden en klaar voor gebruik."
+          }
+        }
+      }
+    },
+    "This stops the process and clears its output." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dit stopt het proces en wist de uitvoer."
+          }
+        }
+      }
+    },
+    "This subagent did not produce any timeline output." : {
+
+    },
+    "This subagent is working. Its timeline output will appear here." : {
+
+    },
+    "This terminal is no longer part of the selected project." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deze terminal hoort niet meer bij het geselecteerde project."
+          }
+        }
+      }
+    },
+    "This thread is open and ready for a message." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deze thread is geopend en klaar voor een bericht."
+          }
+        }
+      }
+    },
+    "Thread location" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Threadlocatie"
+          }
+        }
+      }
+    },
+    "Time" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tijd"
+          }
+        }
+      }
+    },
+    "Tokens stay in this-device-only Keychain storage." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tokens blijven in de alleen-op-dit-apparaat Sleutelhanger."
+          }
+        }
+      }
+    },
+    "Try Again" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Probeer opnieuw"
+          }
+        }
+      }
+    },
+    "Type" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Typ"
+          }
+        }
+      }
+    },
+    "Ultra" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ultra"
+          }
+        }
+      }
+    },
+    "Unavailable" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niet beschikbaar"
+          }
+        }
+      }
+    },
+    "Unknown" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Onbekend"
+          }
+        }
+      }
+    },
+    "Unknown Mermaid rendering error." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Onbekende fout bij het weergeven van Mermaid."
+          }
+        }
+      }
+    },
+    "Unlock" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ontgrendel"
+          }
+        }
+      }
+    },
+    "Unlock access to your T3 Code environments." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ontgrendel toegang tot je T3 Code-omgevingen."
+          }
+        }
+      }
+    },
+    "Untrusted commands" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niet-vertrouwde commando's"
+          }
+        }
+      }
+    },
+    "Up One Folder" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eén map omhoog"
+          }
+        }
+      }
+    },
+    "Updating" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bijwerken"
+          }
+        }
+      }
+    },
+    "Use Option as Meta" : {
+
+    },
+    "Use iPad Passcode" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gebruik iPad-toegangscode"
+          }
+        }
+      }
+    },
+    "Use the permissions defined in config.toml." : {
+
+    },
+    "Wait for the current turn to finish before continuing the plan." : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wacht tot de huidige beurt is afgerond voordat je doorgaat met het plan."
+          }
+        }
+      }
+    },
+    "Waiting for terminal output…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wachten op terminaluitvoer…"
+          }
+        }
+      }
+    },
+    "When needed" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Indien nodig"
+          }
+        }
+      }
+    },
+    "Working for %@" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bezig gedurende %@"
+          }
+        }
+      }
+    },
+    "Working…" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bezig…"
+          }
+        }
+      }
+    },
+    "Working directory" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Werkmap"
+          }
+        }
+      }
+    },
+    "Workspace" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Werkruimte"
+          }
+        }
+      }
+    },
+    "Worktree" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Worktree"
+          }
+        }
+      }
+    },
+    "You" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jij"
+          }
+        }
+      }
+    },
+    "Your unsaved draft was kept, but the host has a newer version. Discard the draft to load that version before editing again; this draft will not overwrite it." : {
+
+    },
+    "project" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "project"
+          }
+        }
+      }
+    },
+    "terminal" : {
+      "localizations" : {
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "terminal"
+          }
+        }
+      }
+    },
+    "this project" : {
+
+    },
+    "•" : {
+
+    }
+  },
+  "version" : "1.3"
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" shape-rendering="geometricPrecision">
+  <path
+    d="M755 225H500C355 225 270 290 270 380C270 465 335 510 470 545L550 565C685 600 760 660 760 730C760 790 690 815 540 815H285"
+    fill="none"
+    stroke="#1677FF"
+    stroke-width="170"
+    stroke-linecap="butt"
+    stroke-linejoin="round"
+  />
+</svg>

@@ -1,0 +1,34 @@
+{
+  "fill" : {
+    "solid" : "extended-srgb:0.04314,0.07059,0.12549,1.00000"
+  },
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "image-name" : "SlopLinkCyan.svg",
+          "name" : "Cyan Route"
+        },
+        {
+          "image-name" : "SlopLinkBlue.svg",
+          "name" : "Electric Blue S"
+        }
+      ],
+      "name" : "Ribbon S",
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.3
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "circles" : [
+      "watchOS"
+    ],
+    "squares" : "shared"
+  }
+}

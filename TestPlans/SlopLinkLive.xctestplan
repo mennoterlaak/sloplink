@@ -1,0 +1,34 @@
+{
+  "configurations" : [
+    {
+      "id" : "9112CA40-531E-4FE5-A870-E1FA14CF05A6",
+      "name" : "SlopLink Live",
+      "options" : {
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "codeCoverage" : false,
+    "testTimeoutsEnabled" : true
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : false,
+      "selectedTests" : [
+        "SlopLinkLiveHostUITests/testLiveAddsEnvironmentWithoutReplacingExistingHost",
+        "SlopLinkLiveHostUITests/testLiveCodexVerticalSlice",
+        "SlopLinkLiveHostUITests/testLiveWorkspaceToolsSurface",
+        "SlopLinkLiveHostUITests/testLivePairingPersistsOnPasscodeFreeDevelopmentDevice",
+        "SlopLinkLiveHostUITests/testLiveTerminalUsesDirectKeyboardInput",
+        "SlopLinkLiveLifecycleUITests/testLiveExistingHostSendsPromptWithoutReconnect",
+        "SlopLinkLiveLifecycleUITests/testLiveNewThreadSelectionSurvivesPhysicalBackgroundAndForeground"
+      ],
+      "target" : {
+        "containerPath" : "container:SlopLink.xcodeproj",
+        "identifier" : "16A58AC53155E43A9F20D711",
+        "name" : "SlopLinkUITests"
+      }
+    }
+  ],
+  "version" : 1
+}

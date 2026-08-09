@@ -1,0 +1,7 @@
+// Public defaults. Keep signing accounts and release identifiers in the
+// ignored Local.xcconfig file, never in the repository.
+SLOPLINK_BUNDLE_ID = app.sloplink
+SLOPLINK_KEYCHAIN_GROUP = app.sloplink.shared
+SLOPLINK_STORAGE_NAMESPACE = app.sloplink
+
+#include? "Local.xcconfig"
